@@ -1,26 +1,50 @@
 body {
+    margin: 0;
+    background-color:beige;
+}
+.body href{
+    transform: translate(100%,50%);
+}
+header {
+    display: flex;
+    height: 70px;
+    width: stretch;
+    background-color: red;
+    position: fixed;
+    z-index: 2; 
+    justify-content:space-between;
 }
 .monstruo {
     width: 50%;
     height: 50%;
-    transform: translate(-20%, -10%);
+    transform: translate(20%, 10%);
 }
-.tarjeta {
-    position: relative; /* Referencia para los elementos internos */
-    width: 1000px;
-    height: 100px;
-    transform: translate(10%, 0%);
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+        margin-right:10px;
+        z-index:2;
+        height:70px;
 }
 
 .texto-encima {
-    position: absolute; /* Saca el texto del flujo normal y lo flota */
-    top: 10%; /* Lo baja a la mitad */
-    left: 50%; /* Lo mueve a la mitad */
-    transform: translate(-50%, -50%); /* Lo centra exactamente */
-    font:larger;
-
-    background-color: red; /* Color sólido de fondo */
-    /**/color: #ffffff; /* Color del texto */
-    padding: 20px 800px;
-    z-index: 2; /* Asegura que quede por encima de la imagen */
+    display: flex;
+    font: larger;
+    color: #ffffff;
+    z-index: 1;
+    transform: translate(0%, 0%);
+}
+.search-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    width: 10%;
+}
+.search-button img {
+    display: block;
+    height:50%;
 }
